@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عبدالله | مصمم جرافيك</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header id="siteHeader">
+    <a href="#hero" class="brand" aria-label="الرئيسية">
+      <img src="assets/pages/4.png" alt="شعار عبدالله" class="header-logo">
+    </a>
+
+    <nav>
+      <a href="#hero" class="active">الرئيسية</a>
+      <a href="#about">خدماتي</a>
+      <a href="#works">أعمالي</a>
+      <a href="#stores">متاجري</a>
+      <a href="#contact">تواصل معي</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-btn" type="button">EN</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+
+    <div class="hero-eyebrow reveal">✦ مصمم جرافيك · واجهات UI</div>
+
+    <h1 class="reveal">منور موقعي الخاص</h1>
+
+    <p class="hero-sub reveal">
+      أحوّل الأفكار إلى هويات بصرية راقية، من الشعار إلى الواجهة الكاملة — بدقة وأناقة.
+    </p>
+
+    <div class="hero-cta reveal">
+      <button class="btn-main" onclick="document.getElementById('works').scrollIntoView({behavior:'smooth'})">
+        تصفح أعمالي
+      </button>
+      <button class="btn-ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        تواصل معي
+      </button>
+    </div>
+
+    <div class="hero-scroll">للأسفل</div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ABOUT -->
+  <section class="about-section reveal" id="about">
+    <div class="about-inner">
+
+      <div class="about-logo-box">
+        <img src="assets/pages/6.png" alt="شعار عبدالله">
+      </div>
+
+      <div class="about-text">
+        <div class="about-label">من أنا</div>
+
+        <h2>عبدالله الزهراني<br><span>مصمم سعودي</span></h2>
+
+        <p>
+          مصمم جرافيك مهتم ببناء الهويات البصرية، الواجهات، الإعلانات الرقمية، وتجارب العلامات التجارية.
+        </p>
+
+        <p>
+          أعمل مع المشاريع والمتاجر لتحويل أفكارهم إلى تصاميم واضحة، راقية، ومناسبة لهوية كل مشروع.
+        </p>
+
+        <div class="about-tags">
+          <span class="tag">هوية بصرية</span>
+          <span class="tag">تصميم UI/UX</span>
+          <span class="tag">Figma</span>
+          <span class="tag">Adobe Suite</span>
+          <span class="tag">موشن جرافيك</span>
+          <span class="tag">تصميم إعلانات</span>
+          <span class="tag">إخراج فني</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section class="site-banner reveal">
+    <img src="assets/pages/البنر الخاص في  للموقع.png" alt="بنر الموقع">
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- WORKS -->
+  <section class="works-section reveal" id="works">
+    <div class="section-header">
+      <div>
+        <div class="section-label">أبرز</div>
+        <h2 class="section-title">أعمالي</h2>
+      </div>
+
+      <div class="slider-controls">
+        <button class="ctrl-btn" onclick="slide(-1)" aria-label="السابق">→</button>
+        <button class="ctrl-btn" onclick="slide(1)" aria-label="التالي">←</button>
+      </div>
+    </div>
+
+    <div class="works-slider">
+      <div class="work-card wc1">
+        <img src="assets/pages/logo rakeez.png" alt="هوية بصرية" class="work-card-img">
+        <div class="work-card-overlay">
+          <div class="work-card-cat">Branding</div>
+          <div class="work-card-title">هوية بصرية</div>
+          <div class="work-card-desc">تصميم هوية كاملة بأسلوب راقٍ ومتناسق.</div>
+        </div>
+      </div>
+
+      <div class="work-card wc2">
+        <img src="assets/works/work2.jpg" alt="تصميم شعار" class="work-card-img">
+        <div class="work-card-overlay">
+          <div class="work-card-cat">Logo</div>
+          <div class="work-card-title">تصميم شعار</div>
+          <div class="work-card-desc">شعارات احترافية قابلة للاستخدام التجاري.</div>
+        </div>
+      </div>
+
+      <div class="work-card wc3">
+        <img src="assets/works/work3.jpg" alt="منشورات تواصل" class="work-card-img">
+        <div class="work-card-overlay">
+          <div class="work-card-cat">Social</div>
+          <div class="work-card-title">منشورات تواصل</div>
+          <div class="work-card-desc">تصاميم سوشيال ميديا مرتبة وجذابة.</div>
+        </div>
+      </div>
+
+      <div class="work-card wc4">
+        <img src="assets/works/work4.jpg" alt="واجهات مواقع" class="work-card-img">
+        <div class="work-card-overlay">
+          <div class="work-card-cat">UI</div>
+          <div class="work-card-title">واجهات مواقع</div>
+          <div class="work-card-desc">واجهات نظيفة متوافقة مع الهوية.</div>
+        </div>
+      </div>
+
+      <div class="work-card wc5">
+        <img src="assets/works/work5.jpg" alt="قوالب إعلانية" class="work-card-img">
+        <div class="work-card-overlay">
+          <div class="work-card-cat">Ads</div>
+          <div class="work-card-title">قوالب إعلانية</div>
+          <div class="work-card-desc">إعلانات رقمية بجودة عالية وجاهزة للنشر.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- STORES -->
+  <section class="stores-section reveal" id="stores">
+    <div class="section-header">
+      <div>
+        <div class="section-label">تصفح</div>
+        <h2 class="section-title">متاجري</h2>
+      </div>
+    </div>
+
+    <div class="stores-grid">
+      <a class="store-card" href="https://store1.example.com" target="_blank" rel="noopener">
+        <div class="store-img-wrap">
+          <img src="assets/pages/logo rakeez.png" alt="الاشتراكات الرقمية" class="store-bg-img">
+          <div class="store-logo-wrap">
+            <img src="assets/pages/logo rakeez.png" alt="شعار الاشتراكات" class="store-logo">
+          </div>
+        </div>
+        <div class="store-info">
+          <div class="store-name">الاشتراكات الرقمية</div>
+          <div class="store-desc">أدوات وخدمات رقمية تساعدك على تطوير مشروعك بسهولة.</div>
+          <div class="store-arrow">اكتشف المزيد ←</div>
+        </div>
+      </a>
+
+      <a class="store-card" href="https://store2.example.com" target="_blank" rel="noopener">
+        <div class="store-img-wrap">
+          <img src="assets/stores/store2-bg.jpg" alt="الملفات الرقمية" class="store-bg-img">
+          <div class="store-logo-wrap">
+            <img src="assets/stores/store2-logo.png" alt="شعار الملفات" class="store-logo">
+          </div>
+        </div>
+        <div class="store-info">
+          <div class="store-name">الملفات الرقمية</div>
+          <div class="store-desc">قوالب وملفات جاهزة للاستخدام في مشاريعك.</div>
+          <div class="store-arrow">اكتشف المزيد ←</div>
+        </div>
+      </a>
+
+      <a class="store-card" href="https://store3.example.com" target="_blank" rel="noopener">
+        <div class="store-img-wrap">
+          <img src="assets/stores/store3-bg.jpg" alt="منصات التواصل" class="store-bg-img">
+          <div class="store-logo-wrap">
+            <img src="assets/stores/store3-logo.png" alt="شعار التواصل" class="store-logo">
+          </div>
+        </div>
+        <div class="store-info">
+          <div class="store-name">منصات التواصل</div>
+          <div class="store-desc">خدمات تصميم وإدارة محتوى للسوشيال ميديا.</div>
+          <div class="store-arrow">اكتشف المزيد ←</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SOCIAL -->
+  <section class="social-section reveal" id="contact">
+    <div class="section-label">تواصل معي</div>
+    <h2>تجدني هنا</h2>
+    <p>متاح لمشاريع جديدة — تواصل معي عبر المنصة التي تناسبك</p>
+
+    <div class="social-grid">
+      <a class="social-card x" href="https://x.com/designerabgjtw?s=21" target="_blank" data-user="@USERNAME">
+        <div class="social-icon">𝕏</div>
+        <div class="social-name">تويتر / X</div>
+      </a>
+
+      <a class="social-card instagram" href="https://www.instagram.com/designerabdullah1?igsh=a2YzYjd0enZjMWhu&utm_source=qr" target="_blank" data-user="@USERNAME">
+        <div class="social-icon">📸</div>
+        <div class="social-name">إنستجرام</div>
+      </a>
+
+      <a class="social-card behance" href="https://www.tiktok.com/@desigqvgbbw?_r=1&_t=ZS-96ParksOqfq" target="_blank" data-user="@USERNAME">
+        <div class="social-icon">tik</div>
+        <div class="social-name">تيك توك</div>
+      </a>
+
+      <a class="social-card linkedin" href="https://linkedin.com/in/USERNAME" target="_blank" data-user="@USERNAME">
+        <div class="social-icon">💼</div>
+        <div class="social-name">لينكدإن</div>
+      </a>
+
+      <a class="social-card whatsapp" href="https://wa.me/966508849485" target="_blank" data-user="+966500000000">
+        <div class="social-icon">💬</div>
+        <div class="social-name">واتساب</div>
+      </a>
+
+      <a class="social-card dribbble" href="#" target="_blank" data-user="@USERNAME">
+        <div class="social-icon">Dr</div>
+        <div class="social-name">دريبل</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>صُمّم بشغف ✦ عبدالله — جميع الحقوق محفوظة © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
